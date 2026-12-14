@@ -1,0 +1,21 @@
+{
+  "interval_precision_digits": 55,
+  "components": 57,
+  "nodal_intervals_per_component": 64,
+  "geometry_pass_count": 57,
+  "domain_pass_count": 57,
+  "min_orientation_cross_lower": 1.0418925817539362,
+  "min_homotopy_margin_lower": 0.8744671380951536,
+  "min_activity_lower": 0.3134158654175779,
+  "max_activity_upper": 0.9469833909670382,
+  "min_unused_energy_share_lower": 0.09474173195429625,
+  "L_F_global_upper": 4.075204650010001,
+  "interval_nodal_max_over_all": 2.341871841805728e-06,
+  "interval_continuum_defect_upper_max": 0.05202582136775409,
+  "max_D_R_upper": 1.0598291745189448,
+  "min_induced_phase_map_derivative_lower": 0.867543001075906,
+  "naive_F57_derivative_log10_bound": 34.77851712076409,
+  "naive_F912_derivative_log10_bound": 556.4562739322255,
+  "invariant_circle_existence_proved": false,
+  "cause": "No validated inverse bound for the linearized invariance equation, no uniform invariant normal bundle/dominated splitting."
+}

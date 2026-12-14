@@ -1,0 +1,9 @@
+rho_mm2,q_digitized_approx,split
+8.0,0.28,calibration
+11.8,0.34,calibration
+24.3,0.58,calibration
+27.5,0.62,calibration
+36.1,0.82,calibration
+45.0,0.98,held_out
+52.5,1.0,held_out
+64.6,1.0,held_out

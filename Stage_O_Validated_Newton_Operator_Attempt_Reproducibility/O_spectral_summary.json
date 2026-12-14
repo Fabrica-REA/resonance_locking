@@ -1,0 +1,12 @@
+{
+  "initial_rms": 2.3048335722704764e-07,
+  "updated_rms": 1.2590088214325975e-07,
+  "initial_max": 2.6180125803909604e-06,
+  "updated_max": 1.6022817950211987e-06,
+  "initial_energy": 1.0900752997115156e-10,
+  "updated_energy": 3.252631791937342e-11,
+  "min_activity_updated": 0.3144647586478184,
+  "max_activity_updated": 0.9152749345046929,
+  "min_energy_share_updated": 0.22759059138858323,
+  "min_unused_fraction_updated": 0.14984536568218176
+}

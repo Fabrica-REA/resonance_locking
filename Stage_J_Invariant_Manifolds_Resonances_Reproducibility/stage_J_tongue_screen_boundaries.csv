@@ -1,0 +1,6 @@
+mu,n_locked_samples,min_r,max_r,observed_width,grid_step,status
+3.78,1,0.7215,0.7215,0.0,0.0005,finite-time screening only
+3.82,1,0.725,0.725,0.0,0.0005,finite-time screening only
+3.86,7,0.724,0.727,0.0030000000000000027,0.0005,finite-time screening only
+3.9,29,0.718,0.732,0.014000000000000012,0.0005,finite-time screening only
+3.94,24,0.7215,0.733,0.011499999999999955,0.0005,finite-time screening only

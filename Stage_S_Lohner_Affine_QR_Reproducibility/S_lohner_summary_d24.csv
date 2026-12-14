@@ -1,0 +1,2 @@
+component,theta,depth,halfwidth,steps_reached,failure_step,status,max_coordinate_radius,max_qr_orthogonality_upper,elapsed_s
+20,0.441786466911,24,1.1703344634137277e-08,88,88,LOST_USEFUL_TUBE,1.1134549339063895,1.1025294308725882e-13,0.4902958869934082

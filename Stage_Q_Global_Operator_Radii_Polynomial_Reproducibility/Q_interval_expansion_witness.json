@@ -1,0 +1,10 @@
+{
+  "component": 43,
+  "theta": 0.0,
+  "verified_one_step_gain_lower": 2.4189082833172524,
+  "verified_one_step_gain_upper": 2.418908283317255,
+  "num_lb": 2.4189082833172533,
+  "den_ub": 1.0000000000000002,
+  "precision_digits": 48,
+  "interpretation": "For frozen binary64 geometry, an explicit normal input expands in one step; hence a direct one-step normal contraction argument fails"
+}

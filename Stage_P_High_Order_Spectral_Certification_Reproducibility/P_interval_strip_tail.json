@@ -1,0 +1,16 @@
+{
+  "rho": 0.3,
+  "precision_decimal": 48,
+  "model": "exact binary64 polynomial inputs interpreted as exact real coefficients",
+  "M_strip_upper": 7.7600753715871065,
+  "max_imag_logit_upper": 0.23122575286160124,
+  "critical_component": 33,
+  "Fourier_tail_upper": {
+    "64": 2.0349281096443633e-07,
+    "96": 1.3782310971593449e-11,
+    "128": 9.33458508030057e-16,
+    "160": 6.322196531551333e-20,
+    "192": 4.2819438292883056e-24
+  },
+  "scope": "continuum residual Fourier tail only; NOT bound on linear inverse nor invariance existence"
+}

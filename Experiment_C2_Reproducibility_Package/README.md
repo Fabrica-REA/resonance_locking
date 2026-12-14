@@ -1,0 +1,1 @@
+Experiment C2: approximated digitized points from Section 9.23 of uploaded research dossier. Run: python reproduce_C2.py. Requires numpy scipy pandas matplotlib. High-density holdout is not independent specimen or time-series validation. No original raw data were available. Models are deliberately simple baselines; energy parameter degeneracy is structural.

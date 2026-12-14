@@ -1,0 +1,9 @@
+{
+  "adjoint_relative_error": 4.8911089505032e-15,
+  "max_absolute_fd_error": 1.369206631372799e-07,
+  "max_relative_fd_error": 1.5827516199418207e-06,
+  "operator_shape": [
+    54834,
+    18981
+  ]
+}

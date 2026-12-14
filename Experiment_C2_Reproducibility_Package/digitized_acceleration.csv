@@ -1,0 +1,10 @@
+rho_mm2,A_digitized_approx,v_emergent_m_s_if_cm_217,split
+0.0,1.0,217.0,calibration
+8.0,1.01,219.17000000000002,calibration
+11.8,1.03,223.51000000000002,calibration
+24.3,1.15,249.54999999999998,calibration
+27.5,1.19,258.22999999999996,calibration
+36.1,1.4,303.79999999999995,calibration
+45.0,1.67,362.39,held_out
+52.5,1.74,377.58,held_out
+64.6,1.94,420.97999999999996,held_out

@@ -1,0 +1,17 @@
+quantity,value,units,status,source
+Fineberg critical speed,330.0,m/s,Primary-source summary (PRB 1992),doi:10.1103/PhysRevB.45.5146
+Fineberg critical speed uncertainty,30.0,m/s,Primary-source summary (PRB 1992),doi:10.1103/PhysRevB.45.5146
+Pattern wavelength (approximate),1.0,mm,Earlier working-paper assumed/estimated scale; verify from original figure,Section 9.37 user-supplied PDF
+Kinematic period nominal,3.0303030303030303,microseconds,Derived from wavelength/speed (not delay measurement),calculation
+Kinematic period lower (speed uncertainty only),2.777777777777778,microseconds,Derived (wavelength error excluded),calculation
+Kinematic period upper (speed uncertainty only),3.3333333333333335,microseconds,Derived (wavelength error excluded),calculation
+PMDE assumed delay,3.0,microseconds,"Prior model assumption, not independently calibrated",Article 5 working conversation
+Model vs kinematic nominal relative discrepancy,0.010101010101010137,fraction,"Compatibility, not confirmation",calculation
+Scheibert microcracking threshold,165.0,m/s,Primary-source abstract and subsequent Bonamy review,doi:10.1103/PhysRevLett.104.045501
+Scheibert approximate microbranching threshold,317.0,m/s,Working-source estimate; specimen dependent,Section 9.23 user-supplied PDF
+Energy at crack initiation,0.42,kJ/m^2,Working source and Bonamy review,Section 9.23; Bonamy 2017
+Energy after first transition,1.34,kJ/m^2,Working-source approximate digitization; not raw data,Section 9.23 user-supplied PDF
+Ratio of above energies,3.1904761904761907,dimensionless,Arithmetic; NOT identified with logistic control parameter,calculation
+Acoustic perturbation fraction,0.05,fraction,Primary-source qualitative perturbation magnitude,doi:10.1103/PhysRevLett.80.341
+Normalized shape RMSE (linear vs sqrt),0.18257418356683686,dimensionless,Analytical comparison of hypotheses; not fit to experimental raw data,calculation
+Normalized shape max difference,0.25,dimensionless,Analytical comparison of hypotheses,calculation

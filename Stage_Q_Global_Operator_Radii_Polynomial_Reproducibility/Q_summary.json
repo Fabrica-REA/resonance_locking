@@ -1,0 +1,22 @@
+{
+  "stage": "Q",
+  "number_of_components": 57,
+  "number_local_interval_matrices_checked": 57,
+  "all_local_matrices_verified": true,
+  "max_interval_inverse_defect_upper": 1.3924393136978319e-14,
+  "max_local_inverse_inf_upper": 36.68689157775968,
+  "min_local_inverse_inf_upper": 10.958641548322525,
+  "phase_coverage_interval": "theta=0 only; projectors are frozen binary64 inputs",
+  "phase_samples_float64": 912,
+  "max_sampled_one_step_normal_gain": 2.4395438187988825,
+  "min_sampled_one_step_normal_gain": 1.262506147223543,
+  "sampled_gain_witness_component": 43,
+  "sampled_gain_witness_theta": 3.5342917352885173,
+  "sampled_gain_witness_norm": 2.4395438187988834,
+  "simple_one_step_neumann_contraction_condition": "fails: norm >= witnessed gain > 1",
+  "global_inverse_norm_certified": false,
+  "complete_gauge_fixed_infinite_dimensional_operator_certified": false,
+  "radii_polynomial_verified": false,
+  "main_reason": "No all-angle interval normal cocycle/invariant splitting, no verified inverse on the full Fourier Banach space, no interval bounds for Z1 and Z2",
+  "note": "Local interval verification is NOT a global certificate. Numerical angular grid is only a screen."
+}

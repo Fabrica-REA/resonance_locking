@@ -1,0 +1,13 @@
+{
+  "scale": 0.7207388061485499,
+  "L_F": 4.077144299999999,
+  "source": "Stage M exact 36D map",
+  "nodes": 4096,
+  "max_nodal_residual": 2.663083360165963e-06,
+  "max_mesh_residual_bound": 0.0008147746397113145,
+  "min_dominance_margin": 1.2750377290297406,
+  "min_analytic_cross_lower": 1.320133052682906,
+  "min_sample_mesh_cross_lower": 1.711048608850978,
+  "number_embedded_candidates": 57,
+  "one_step_max_phase_model_error": 4.947719686239091e-06
+}

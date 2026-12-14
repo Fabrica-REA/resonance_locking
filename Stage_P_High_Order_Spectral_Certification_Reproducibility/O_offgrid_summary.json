@@ -1,0 +1,29 @@
+{
+  "N": 33,
+  "out_of_grid_angles": 128,
+  "original_offgrid_rms": 2.30483357226421e-07,
+  "corrected_offgrid_rms": 3.2775586185296063e-07,
+  "original_offgrid_max": 2.5251469455422892e-06,
+  "corrected_offgrid_max": 6.950805682470751e-06,
+  "ratio": 0.7032165829876799,
+  "max_abs_coef_correction": 2.7088708840445745e-06,
+  "max_abs_angle_coef_correction": 1.2299069784919864e-05,
+  "solve": {
+    "N": 33,
+    "dimension": 69597,
+    "nnz": 2494206,
+    "original_rms": 2.293036795092792e-07,
+    "original_max": 2.3525620216346965e-06,
+    "linear_rms": 3.4874735662154357e-10,
+    "linear_relative": 0.0015209190014964877,
+    "newton_nonlinear_rms": 3.487504471331781e-10,
+    "newton_nonlinear_max": 4.453989843611339e-09,
+    "correction_inf": 8.685214285019092e-06,
+    "phase_correction_inf": 1.9536839634020565e-05,
+    "iterations": 1300,
+    "termination": 7,
+    "condition_estimate": 34.237021999779664,
+    "norm_A_estimate": 73.35113822838564,
+    "elapsed_s": 9.627114522
+  }
+}

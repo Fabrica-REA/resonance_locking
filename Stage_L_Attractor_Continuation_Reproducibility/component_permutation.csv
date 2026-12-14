@@ -1,0 +1,5 @@
+rIII,seed,components,minimum_transition_purity,mean_transition_purity,permutation_unique_successors,cycle_length,same_label_lag57,same_label_lag171
+0.725,451,57,1.0,1.0,57,57,1.0,1.0
+0.726,451,57,1.0,1.0,57,57,1.0,1.0
+0.72375,815,57,1.0,1.0,57,57,1.0,1.0
+0.72375,451,1,1.0,1.0,1,1,1.0,1.0
