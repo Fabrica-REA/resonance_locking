@@ -1,4 +1,3 @@
-# dgh_mfg
 paper: Resonance locking and cyclic invariant-curve candidates in a delayed energy-partitioned three-mode map
 Authors: Lucas Maximo Alves; Celso Yoshikazu Ishida
 
